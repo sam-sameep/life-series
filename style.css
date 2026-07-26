@@ -1,0 +1,430 @@
+:root {
+  --bg: #0a0a0a;
+  --bg-soft: #141414;
+  --card: #1c1c1c;
+  --card-hover: #262626;
+  --red: #e50914;
+  --red-dim: #b00710;
+  --text: #f5f5f1;
+  --text-dim: #b3b3b3;
+  --text-faint: #7a7a7a;
+  --radius: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 20px 5%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.85), transparent);
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--red);
+}
+
+.logo span {
+  color: var(--text);
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  padding: 0 6%;
+  background:
+    radial-gradient(ellipse at top right, rgba(229, 9, 20, 0.18), transparent 55%),
+    linear-gradient(180deg, #1a1a1a 0%, #0a0a0a 70%);
+}
+
+.hero-content {
+  max-width: 640px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-tag {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 9vw, 6rem);
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1;
+  margin-bottom: 18px;
+}
+
+.hero-sub {
+  font-size: 1.05rem;
+  color: var(--text-dim);
+  font-style: italic;
+  margin-bottom: 14px;
+}
+
+.hero-rating {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hero-genres {
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  margin-bottom: 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: none;
+  border-radius: 6px;
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, opacity 0.15s ease;
+  font-family: inherit;
+}
+
+.btn-play {
+  background: var(--text);
+  color: #000;
+}
+
+.btn-play:hover {
+  background: #d9d9d9;
+  transform: translateY(-1px);
+}
+
+.btn-episodes {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text);
+}
+
+.btn-episodes:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-1px);
+}
+
+.hero-fade {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 120px;
+  background: linear-gradient(to top, var(--bg), transparent);
+}
+
+/* Seasons */
+.season {
+  padding: 60px 6%;
+}
+
+.season-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.coming-soon-tag {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--red);
+  letter-spacing: 1px;
+}
+
+.episode-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 900px;
+}
+
+/* Episode cards */
+.episode-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.episode-card:hover {
+  background: var(--card-hover);
+  transform: translateY(-1px);
+}
+
+.episode-card.open {
+  background: var(--card-hover);
+}
+
+.episode-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 24px;
+}
+
+.episode-number {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-faint);
+  min-width: 34px;
+  text-align: center;
+}
+
+.episode-heading {
+  flex: 1;
+  min-width: 0;
+}
+
+.episode-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.episode-hint {
+  font-size: 0.85rem;
+  color: var(--text-faint);
+}
+
+.episode-toggle {
+  font-size: 1.3rem;
+  color: var(--text-dim);
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.episode-card.open .episode-toggle {
+  transform: rotate(45deg);
+  color: var(--red);
+}
+
+.episode-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.45s ease, padding 0.35s ease;
+  padding: 0 24px;
+}
+
+.episode-card.open .episode-body {
+  padding: 0 24px 26px;
+}
+
+.episode-body p {
+  color: var(--text-dim);
+  font-size: 0.98rem;
+  margin-bottom: 10px;
+}
+
+.episode-body p:last-child {
+  margin-bottom: 0;
+}
+
+.trivia-box {
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-left: 3px solid var(--red);
+  background: rgba(229, 9, 20, 0.08);
+  border-radius: 4px;
+}
+
+.trivia-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--red);
+  margin-bottom: 6px;
+}
+
+.trivia-box p {
+  color: var(--text-dim);
+  font-size: 0.92rem;
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+/* Season 3 coming soon */
+.season-coming-soon .episode-card {
+  border: 1px dashed rgba(229, 9, 20, 0.4);
+}
+
+/* Post credit scene */
+.post-credit {
+  position: relative;
+  background: #000;
+  padding: 100px 6% 140px;
+  text-align: center;
+}
+
+.post-credit-fade {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: linear-gradient(to bottom, var(--bg), transparent);
+}
+
+.post-credit-content {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.post-credit-label {
+  color: var(--red);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+}
+
+.post-credit-intro p {
+  color: var(--text-faint);
+  font-style: italic;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.post-credit-intro {
+  margin-bottom: 46px;
+}
+
+.post-credit-body p {
+  color: var(--text);
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.post-credit-body p.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Are you still watching overlay */
+.still-watching-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.97);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease;
+}
+
+.still-watching-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.still-watching-box {
+  text-align: center;
+}
+
+.still-watching-question {
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.still-watching-btn {
+  margin: 0 auto;
+  display: block;
+}
+
+.still-watching-note {
+  margin-top: 16px;
+  color: var(--text-faint);
+  font-style: italic;
+}
+
+.still-watching-overlay.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .hero {
+    padding: 0 5%;
+    min-height: 85vh;
+  }
+
+  .season {
+    padding: 44px 5%;
+  }
+
+  .episode-header {
+    padding: 16px 16px;
+    gap: 14px;
+  }
+
+  .episode-body {
+    padding: 0 16px;
+  }
+
+  .episode-card.open .episode-body {
+    padding: 0 16px 20px;
+  }
+
+  .hero-buttons {
+    width: 100%;
+  }
+
+  .btn {
+    flex: 1;
+    text-align: center;
+    padding: 14px 18px;
+  }
+
+  .post-credit {
+    padding: 70px 5% 110px;
+  }
+}

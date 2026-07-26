@@ -2,234 +2,236 @@
 
 const season1 = [
   {
-    title: "The Corridor Incident",
+    title: "The Corridor Incident 🚪👀",
     lines: [
-      "One ordinary school morning.",
-      "One corridor.",
-      "Two students.",
-      "Neither knew that this tiny moment would quietly become the beginning of a story that would last for years."
+      "One ordinary school morning. ☀️",
+      "One corridor. 🚪",
+      "Two students. 👫",
+      "Neither knew that this tiny moment would quietly become the beginning of a story that would last for years. ✨📖"
     ]
   },
   {
-    title: "The Letter That Started Ignoring Probability",
+    title: "The Letter That Started Ignoring Probability 💌🎲",
     lines: [
-      "I wrote a letter expecting absolutely nothing.",
-      "It was simply my way of telling you how I felt.",
-      "Then came Pragya...",
-      "Apparently destiny needed a supporting character to push the plot forward."
+      "I wrote a letter expecting absolutely nothing. ✍️🤷",
+      "It was simply my way of telling you how I felt. 💌❤️",
+      "Then came Pragya... 😅",
+      "Apparently destiny needed a supporting character to push the plot forward. 🎭➡️"
     ]
   },
   {
-    title: "Mission: Just Find a Way to Talk",
+    title: "Mission: Just Find a Way to Talk 🕵️💬",
     lines: [
-      "Snapchat from Taiji's phone.",
-      "Truecaller Chat.",
-      "Whatever worked... worked.",
-      "Looking back, we probably spent more effort finding ways to talk than people spend preparing for exams.",
-      "Those struggle days somehow became golden memories."
+      "Snapchat from Taiji's phone. 📱",
+      "Truecaller Chat. ☎️",
+      "Whatever worked... worked. 😂",
+      "Looking back, we probably spent more effort finding ways to talk than people spend preparing for exams. 😅📚",
+      "Those struggle days somehow became golden memories. 🌟"
     ]
   },
   {
-    title: "Trust Level Increased",
+    title: "Trust Level Increased 🔐📈",
     lines: [
-      "Every story has villains.",
-      "Ours had your class boys.",
-      "Ironically, all the misunderstandings and drama slowly made you trust me more.",
-      "Sometimes life writes funny scripts."
+      "Every story has villains. 🦹",
+      "Ours had your class boys. 😏",
+      "Ironically, all the misunderstandings and drama slowly made you trust me more. 🎭🔑",
+      "Sometimes life writes funny scripts. 😄📝"
     ]
   },
   {
-    title: "The Quiet Episode",
+    title: "The Quiet Episode 🤍",
     lines: [
-      "Life became difficult when I lost Papa.",
-      "There wasn't a perfect thing you could say.",
-      "But you stayed.",
-      "Sometimes presence says more than words ever can."
+      "Life became difficult when I lost Papa. 🙏",
+      "There wasn't a perfect thing you could say. 🤍",
+      "But you stayed. 🤍",
+      "Sometimes presence says more than words ever can. 🕊️"
     ]
   },
   {
-    title: "Written by Long Distance",
+    title: "Written by Long Distance ✈️📍",
     lines: [
-      "No betrayal.",
-      "No dramatic ending.",
-      "Just distance.",
-      "Different cities.",
-      "Different routines.",
-      "Life simply pressed pause."
+      "No betrayal. 🚫",
+      "No dramatic ending. 🎬🚫",
+      "Just distance. 📏",
+      "Different cities. 🏙️",
+      "Different routines. ⏰",
+      "Life simply pressed pause. ⏸️"
     ]
   }
 ];
 
 const season2 = [
   {
-    title: "Previously on... Us",
+    title: "Previously on... Us ⏪",
     lines: [
-      "One message.",
-      "That's all it took.",
-      "After years...",
-      "The series resumed.",
-      "This time, both characters had grown up a little."
+      "One message. 📩",
+      "That's all it took. 😳",
+      "After long time... ⏳",
+      "The series resumed. ▶️",
+      "This time, both characters had grown up a little. 🌱"
     ]
   },
   {
-    title: "Adulting Is Weird",
+    title: "Adulting Is Weird 🧑‍💼🤔",
     lines: [
-      "We started knowing each other more deeply.",
-      "Dreams.",
-      "Careers.",
-      "Family.",
-      "Personal struggles.",
-      "The conversations became different.",
-      "And somehow...",
-      "Even better."
+      "We started knowing each other more deeply. 💬",
+      "Dreams. 💭",
+      "Careers. 💼",
+      "Family. 👨‍👩‍👧",
+      "Personal struggles. 😓",
+      "The conversations became different. 🔄",
+      "And somehow... ✨",
+      "Even better. 🥰"
     ]
   },
   {
-    title: "Fruit Delivery Gone Wrong",
+    title: "Fruit Delivery Gone Wrong 🍎😂",
     lines: [
-      "Hero confidently orders fruits and chocolates.",
-      "Heroine isn't even in the PG.",
-      "Mission Failed Successfully."
+      "Hero confidently orders fruits and chocolates. 🍓🍫",
+      "Heroine isn't even in the PG. 🏠❌",
+      "Mission Failed Successfully. 🤦😂"
     ]
   },
   {
-    title: "GPS: Greatest Problem Situation",
+    title: "GPS: Greatest Problem Situation 📍😤",
     lines: [
-      "One simple request.",
-      "\"Share your cab location.\"",
-      "One unexpectedly discussion.",
-      "Neither person won.",
-      "Both still laughed about it later."
+      "One simple request. 🙏",
+      "\"Share your cab location.\" 🚕📍",
+      "One unexpectedly discussion. 😅",
+      "Neither person won. 🤷‍♂️🤷‍♀️",
+      "Both still laughed about it later. 😂"
     ]
   },
   {
-    title: "2 AM Premiere",
+    title: "2 AM Premiere 🌙🎬",
     lines: [
-      "Finally waiting till 2 AM.",
-      "Birthday call was made.",
-      "Featuring what I still believe is my best edited birthday video ever.",
-      "Self-certified masterpiece."
+      "Finally waiting till 2 AM. ⏰",
+      "Birthday call was made. 📞🎂",
+      "Featuring what I still believe is my best edited birthday video ever. 🎥🏆",
+      "Self-certified masterpiece. 😎"
     ]
   },
   {
-    title: "The Things You Don't Say",
+    title: "The Things You Don't Say 🤐💛",
     lines: [
-      "I know you don't easily let people see what's going on inside.",
-      "You carry a lot quietly.",
-      "Maybe that's just who you are.",
-      "Which is why...",
-      "Every time you choose to tell me what's bothering you...",
-      "Every time you share a fear...",
-      "A frustration...",
-      "A random rant...",
-      "Or simply how your day went...",
-      "It never feels ordinary to me.",
-      "It feels like trust.",
-      "And I hope you always know...",
-      "You never have to carry everything alone."
+      "I know you don't easily let people see what's going on inside. 🫥",
+      "You carry a lot quietly. 🤍",
+      "Maybe that's just who you are. 🌙",
+      "Which is why... 💭",
+      "Every time you choose to tell me what's bothering you... 🗣️",
+      "Every time you share a fear... 😟",
+      "A frustration... 😤",
+      "A random rant... 😅",
+      "Or simply how your day went... ☕",
+      "It never feels ordinary to me. ✨",
+      "It feels like trust. 🤝",
+      "And I hope you always know... 💛",
+      "You never have to carry everything alone. 🤗"
     ]
   },
   {
-    title: "The Girl Who Somehow Finds Her Way Back",
+    title: "The Girl Who Somehow Finds Her Way Back 🔄💫",
     lines: [
-      "Some people leave your life quietly.",
-      "Some become memories.",
-      "And then...",
-      "There are a few who somehow keep finding their way back.",
-      "Every time I think the story has finally reached its credits...",
-      "There you are.",
-      "A random message.",
-      "A random conversation.",
-      "A random \"How have you been?\"",
-      "And suddenly...",
-      "The next episode starts playing.",
-      "Maybe that's just what our story does.",
-      "It doesn't know how to say goodbye.",
-      "It only knows how to say...",
-      "\"Previously on...\""
+      "Some people leave your life quietly. 🚶",
+      "Some become memories. 📸",
+      "And then... ✨",
+      "There are a few who somehow keep finding their way back. 🔁",
+      "Every time I think the story has finally reached its credits... 🎬",
+      "There you are. 😊",
+      "A random message. 📩",
+      "A random conversation. 💬",
+      "A random \"How have you been?\" 👋",
+      "And suddenly... ⚡",
+      "The next episode starts playing. ▶️",
+      "Maybe that's just what our story does. 📖",
+      "It doesn't know how to say goodbye. 🚫👋",
+      "It only knows how to say... 😌",
+      "\"Previously on...\" ⏪"
     ],
-    trivia: "Warning: This series has an unusual habit of resuming when nobody expects it."
+    trivia: "Warning: This series has an unusual habit of resuming when nobody expects it. 😅🔄"
   },
   {
-    title: "The Chull Never Left",
+    title: "The Chull Never Left 😄❤️",
     lines: [
-      "We grew older.",
-      "We got busier.",
-      "We disagreed sometimes.",
-      "We disappeared sometimes.",
-      "But one thing never really changed.",
-      "We were always curious about each other's lives.",
-      "It wasn't about having something important to say.",
-      "Sometimes...",
-      "It was just wanting to know,",
-      "\"How are you?\"",
-      "And somehow...",
-      "That tiny question kept bringing us back."
+      "We grew older. 🎂",
+      "We got busier. ⏳",
+      "We disagreed sometimes. 😤",
+      "We disappeared sometimes. 👻",
+      "But one thing never really changed. 🔒",
+      "We were always curious about each other's lives. 👀",
+      "It wasn't about having something important to say. 🤷",
+      "Sometimes... 😊",
+      "It was just wanting to know, 💭",
+      "\"How are you?\" 👋",
+      "And somehow... ✨",
+      "That tiny question kept bringing us back. 🔁❤️"
     ]
   }
 ];
 
 const season3ComingSoon = {
-  title: "Coming Soon...",
+  title: "Coming Soon... 🔜🎬",
   lines: [
-    "Before this series gets its perfect ending...",
-    "There's one exam the heroine absolutely has to conquer.",
-    "The hero, meanwhile, has a few side quests of his own.",
-    "Work hard.",
-    "Earn well.",
-    "Shorten the distance.",
-    "And quietly prepare for a lifetime of doing ridiculously cute things for the heroine...",
-    "Random flowers.",
-    "Late-night desserts.",
-    "Surprise gifts.",
-    "Long drives.",
-    "\"Reached home?\" texts.",
-    "Stealing fries.",
-    "Losing arguments on purpose.",
-    "Basically...",
-    "Spoiling her in every wonderfully silly way possible."
+    "Before this series gets its perfect ending... 🎞️",
+    "There's one exam the heroine absolutely has to conquer. 📚💪",
+    "The hero, meanwhile, has a few side quests of his own. 🎮",
+    "Work hard. 💼",
+    "Earn well. 💰",
+    "Shorten the distance. 📏",
+    "And quietly prepare for a lifetime of doing ridiculously cute things for the heroine... 🥹",
+    "Random flowers. 🌸",
+    "Late-night desserts. 🍰🌙",
+    "Surprise gifts. 🎁",
+    "Long drives. 🚗",
+    "\"Reached home?\" texts. 📱🏠",
+    "Stealing fries. 🍟😏",
+    "Having homemade kadi together, though I don't like eating kadi. 🍲🏡",
+    "Losing arguments on purpose. 😂🙌",
+    "Basically... 😅",
+    "Spoiling her in every wonderfully silly way possible. 🥰"
   ]
 };
 
 const postCreditIntro = [
-  "The narrator disappears.",
-  "For the first time...",
-  "The hero speaks for himself."
+  "The narrator disappears. 🎭",
+  "For the first time... ⏱️",
+  "The hero speaks for himself. 🗣️❤️"
 ];
 
 const postCreditBody = [
-  "I've realised something over the years.",
-  "We've both been busy becoming the people we always wanted to be.",
-  "You've been chasing a dream that deserves every bit of your determination.",
-  "I've been chasing mine too.",
-  "Maybe that's why this story never really disappeared.",
-  "It was simply waiting for both its characters to grow.",
-  "So here's what I quietly hope for...",
-  "That one day you'll become the amazing Chartered Accountant I already know you're capable of being.",
-  "That I'll build the kind of career I'm proud of...",
-  "not because success means anything on its own...",
-  "but because I want distance to stop deciding our story.",
-  "And if life gives us that chance...",
-  "I'd love to spend it making your life a little lighter.",
-  "Random flowers.",
-  "Your favourite snacks without asking.",
-  "Picking you up after a long day.",
-  "Planning silly little surprises.",
-  "Listening when life feels overwhelming.",
-  "Being the person you don't have to pretend to be strong around.",
-  "The one with whom silence is comfortable.",
-  "The one with whom home feels safe.",
-  "Not because I want to rescue you...",
-  "But because I want us to become the kind of home where we both feel safe, understood, and completely ourselves.",
-  "Because after everything...",
-  "I've realised the biggest dream isn't a perfect ending.",
-  "It's building an ordinary life with the extraordinary person who somehow kept finding her way back into my story.",
-  "And if there's one thing our series has taught me...",
-  "It's that the best episodes were never the dramatic ones.",
-  "They were simply the ones where we chose each other.",
-  "Maybe...",
-  "our story was never about finding the perfect ending.",
-  "Maybe it was always about finding our way back to the next episode."
+  "I've realised something over the years. 💭",
+  "We've both been busy becoming the people we always wanted to be. 🌱",
+  "You've been chasing a dream that deserves every bit of your determination. 🔥",
+  "I've been chasing mine too. 💪",
+  "Maybe that's why this story never really disappeared. ✨",
+  "It was simply waiting for both its characters to grow. 🌿",
+  "So here's what I quietly hope for... 🤞",
+  "That one day you'll become the amazing Chartered Accountant I already know you're capable of being. 🎓📊",
+  "That I'll build the kind of career I'm proud of... 💼",
+  "not because success means anything on its own... 🤷",
+  "but because I want distance to stop deciding our story. 📍❤️",
+  "And if life gives us that chance... 🙏",
+  "I'd love to spend it making your life a little lighter. 🎈",
+  "Random flowers. 🌸",
+  "Your favourite snacks without asking. 🍫",
+  "Picking you up after a long day. 🚗",
+  "Planning silly little surprises. 🎉",
+  "Sitting quitly on a beach with holding hands. 🌊🤝",
+  "Listening when life feels overwhelming. 👂🤍",
+  "Being the person you don't have to pretend to be strong around. 🤗",
+  "The one with whom silence is comfortable. 🤫🤍",
+  "The one with whom home feels safe. 🏡",
+  "Not because I want to rescue you... 🙅",
+  "But because I want us to become the kind of home where we both feel safe, understood, and completely ourselves. 🏡❤️",
+  "Because after everything... 💫",
+  "I've realised the biggest dream isn't a perfect ending. 🎬",
+  "It's building an ordinary life with the extraordinary person who somehow kept finding her way back into my story. 💞",
+  "And if there's one thing our series has taught me... 📖",
+  "It's that the best episodes were never the dramatic ones. 🎭",
+  "They were simply the ones where we chose each other. 🤝❤️",
+  "Maybe... 💭",
+  "our story was never about finding the perfect ending. 🔚❌",
+  "Maybe it was always about finding our way back to the next episode. ▶️❤️"
 ];
 
 // ---------- Rendering ----------
